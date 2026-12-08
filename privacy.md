@@ -6,7 +6,7 @@ permalink: /privacy/
 
 **Keepscan — Privacy Policy**
 
-Last updated: November 16, 2026
+Last updated: December 8, 2026
 
 This policy explains how Keepscan ("the App"), made by Baki Uçan ("we"), handles information. Questions: ucnllc@gmail.com
 
@@ -30,12 +30,14 @@ The free version shows ads, and the App uses analytics and purchase services. Th
 - Approximate location derived from the IP address (used by the ad network for ad delivery and fraud prevention)
 - Product interaction data (for example, which features are used, screens viewed, app launches) without document content
 - Purchase history (for subscriptions and restores)
-- Crash and performance data
+- Crash and performance data (crash reports and error codes, without document content, file names or text)
+- Apple Search Ads attribution data (which ad campaign, if any, led to the download)
 
 Services used:
 - Google AdMob (ads) — https://policies.google.com/privacy
 - Google Analytics for Firebase (anonymous usage analytics) — https://policies.google.com/privacy
-- RevenueCat (subscription management) — https://www.revenuecat.com/privacy
+- Firebase Crashlytics (crash and error reports) — https://firebase.google.com/support/privacy
+- RevenueCat (subscription management and ad attribution) — https://www.revenuecat.com/privacy
 - Apple App Store / StoreKit (payments) — https://www.apple.com/legal/privacy/
 
 In the European Economic Area, the United Kingdom and Switzerland, you are asked for consent through Google's consent form before personalized ads are shown. You can change your choice at any time in Settings › Privacy Choices. You can change your tracking choice in iOS Settings › Privacy & Security › Tracking. Pro subscribers do not see ads.
